@@ -6,7 +6,7 @@ public class GetAllClientsUseCase
 {
     public ResponseAllClientsJson Execute()
     {
-        var dbContext = new ProductClientHubDbContext();
+        using var dbContext = new ProductClientHubDbContext();
 
         var clients = dbContext.Clients.ToList();
 

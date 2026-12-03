@@ -13,7 +13,7 @@ namespace ProductClientHub.API.UseCases.Clients.Register
         {
             Validate(request);
 
-            var DbContext = new ProductClientHubDbContext();
+            using var DbContext = new ProductClientHubDbContext();
 
             var entity = new Client
             {
