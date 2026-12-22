@@ -10,7 +10,7 @@ namespace ProductClientHub.API.Infraestructure
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseSqlite("Data Source=E:\\Dev\\ProductClientHub.db3");
+            optionsBuilder.UseSqlite("Data Source=E:\\Dev\\.NET\\Database\\ProductClientHub.db3");
         }
     }
 }
